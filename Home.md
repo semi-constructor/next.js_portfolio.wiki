@@ -1,6 +1,6 @@
 # Welcome to the Next.js Portfolio Wiki
 
-This is the official Wiki for the **Next.js Portfolio** project — a modern, responsive personal portfolio built with [Next.js](https://nextjs.org/)(https://nextjs.org/), designed to showcase your projects, skills, and experience.
+This is the official Wiki for the **Next.js Portfolio** project — a modern, responsive personal portfolio built with [Next.js](https://nextjs.org)(https://nextjs.org/), designed to showcase your projects, skills, and experience.
 
 ## 📌 About the Project
 
